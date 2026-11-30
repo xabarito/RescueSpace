@@ -12,8 +12,8 @@ Empecé RescueSpace porque casi todos los limpiadores de Windows o borran cosas 
 
 Descarga la última versión desde la pestaña **[Releases](https://github.com/xabarito/RescueSpace/releases/latest)**:
 
-- **`RescueSpace_1.0.0_x64-setup.exe`** — Instalador rápido para tu usuario (no pide administrador, crea acceso directo en Inicio y desinstala limpio).
-- **`RescueSpace-1.0.0-portable-x64.exe`** — Ejecutable único portable, doble clic y listo.
+- **`RescueSpace_1.0.1_x64-setup.exe`** — Instalador rápido para tu usuario (no pide administrador, crea acceso directo en Inicio y desinstala limpio).
+- **`RescueSpace-1.0.1-portable-x64.exe`** — Ejecutable único portable, doble clic y listo.
 
 > **¿Sale el aviso azul de Windows SmartScreen?**  
 > Como RescueSpace es un proyecto independiente gratuito y no cuenta todavía con un certificado comercial de firma digital, Windows puede mostrar «Editor desconocido» la primera vez (*Más información → Ejecutar de todas formas*). En cada Release incluimos `SHA256SUMS.txt` y los enlaces de análisis en **VirusTotal** para que puedas comprobar cada archivo antes de abrirlo.

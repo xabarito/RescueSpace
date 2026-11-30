@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.0.1
+
+- Nueva animación vectorial del emblema de RescueSpace en la pantalla de inicio (SVG ligero con pausa automática en segundo plano y soporte para movimiento reducido).
+
 ## v1.0.0
 
 Primera versión pública de RescueSpace para Windows (instalador NSIS bilingüe y ejecutable portable).
